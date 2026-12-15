@@ -1,7 +1,15 @@
-# Frontend
+# Online Shop: Web and Mobile
+
+The frontend of an online shop, our final project for the Platform-Based Development course at UTEC (2023). It has a mobile app made with React Native and Expo, and a website made with React that was still in development.
+
+In the app, users can create an account, search for products, add them to the cart and publish their own. The mobile code is in `MOBILE/lab` and the website is in `P_REACT/zaay`.
+
+This is a fork. The frontend was programmed by Jefersson Quicaña, and the original repository is [JeferssonQE/Fronted_final](https://github.com/JeferssonQE/Fronted_final).
+
+## Frontend
 - [GitHub](https://github.com/Manzanito20003/Fronted_final/edit/main/README.md)
 
-# Backend
+## Backend
 - Desplegado en Railway
 - [GitHub](https://github.com/Manzanito20003/Backend-Deploy.git)
 
